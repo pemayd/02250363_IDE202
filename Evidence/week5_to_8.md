@@ -39,6 +39,6 @@ Note: Notes on functions, pointers and recursion made while reading the library 
 ## E8: C Programming – Handwritten Lab Practice
 ![C practice](../screenshot/c_practice.jpeg)
 
-## E9: C Programming – Library Books
+## E9: Requirement gathering Draft
 
-Note: Books borrowed from the library: [The C Programming Language, by Brian W. Kernighan and Dennis M. Ritchie].
+![requirement](../screenshot/requirement_gatheirng.jpeg)

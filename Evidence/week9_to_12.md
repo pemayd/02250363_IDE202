@@ -69,3 +69,17 @@ Note: Coursera Effective Communication Skills course. This shows course completi
 ![Communication notes](../screenshot/softskills.jpeg)
 
 Note: My notes on the five modules: foundations, active listening, verbal and non-verbal communication, the 7 Cs, and emotional intelligence.
+
+
+## E15: My handwritten practice programs
+
+![handwritten practice](../screenshot/c_practice.jpeg)
+
+## E16: the frontend as a whole is group work, merged by a teammate.
+![git commit](../screenshot/gitt.png)
+
+Note: Pull request
+
+## E17: The commit message shown in my commit list.
+
+![gitcommit](../screenshot/gitcommit.png)
